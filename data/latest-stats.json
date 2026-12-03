@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-03T16:39:33.197Z",
+  "totalEvents": 56,
+  "totalAnnouncements": 86,
+  "totalWithdrawals": 0,
+  "peers": [
+    {
+      "peerAsn": "51185",
+      "eventCount": 10
+    },
+    {
+      "peerAsn": "49434",
+      "eventCount": 7
+    },
+    {
+      "peerAsn": "25091",
+      "eventCount": 5
+    },
+    {
+      "peerAsn": "58308",
+      "eventCount": 5
+    },
+    {
+      "peerAsn": "59890",
+      "eventCount": 5
+    },
+    {
+      "peerAsn": "142289",
+      "eventCount": 4
+    },
+    {
+      "peerAsn": "24482",
+      "eventCount": 3
+    },
+    {
+      "peerAsn": "32653",
+      "eventCount": 3
+    },
+    {
+      "peerAsn": "34927",
+      "eventCount": 3
+    },
+    {
+      "peerAsn": "49544",
+      "eventCount": 2
+    },
+    {
+      "peerAsn": "1828",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "2027",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "6894",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "8298",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "15623",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "29680",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "42064",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "45896",
+      "eventCount": 1
+    },
+    {
+      "peerAsn": "56662",
+      "eventCount": 1
+    }
+  ],
+  "topPrefixes": [
+    {
+      "prefix": "2403:6b80:9::/48",
+      "count": 26
+    },
+    {
+      "prefix": "2a04:fa80:a::/48",
+      "count": 5
+    },
+    {
+      "prefix": "2403:6b80:ffff::/48",
+      "count": 5
+    },
+    {
+      "prefix": "2001:43f8:bf0::/48",
+      "count": 5
+    },
+    {
+      "prefix": "2403:6b80:1::/48",
+      "count": 5
+    },
+    {
+      "prefix": "74.114.155.0/24",
+      "count": 4
+    },
+    {
+      "prefix": "103.62.34.0/24",
+      "count": 3
+    },
+    {
+      "prefix": "2403:6b80:b::/48",
+      "count": 2
+    },
+    {
+      "prefix": "2403:6b80:a::/48",
+      "count": 2
+    },
+    {
+      "prefix": "2a04:fa80:8::/48",
+      "count": 2
+    }
+  ]
+}
