@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "node src/collector.js",
+    "dashboard": "node src/server.js",
+    "compare": "node src/compare.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
