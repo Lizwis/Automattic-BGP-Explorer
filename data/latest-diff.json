@@ -1,6 +1,8 @@
 {
   "asn": "AS2635",
-  "comparedAt": "2026-12-03T15:30:26.427Z",
+  "comparedAt": "2026-12-03T17:13:50.552Z",
+  "previousSnapshot": "2026-12-03T15-14-43.690Z-summary.json",
+  "latestSnapshot": "2026-12-03T15-23-16.907Z-summary.json",
   "previousCollectionAt": "2026-12-03T15:14:43.689Z",
   "latestCollectionAt": "2026-12-03T15:23:16.906Z",
   "previousQueryPeriod": {
@@ -11,13 +13,29 @@
     "start": "2026-11-19T08:00:00",
     "end": "2026-12-03T08:00:00"
   },
-  "previousSnapshot": "2026-12-03T15-14-43.690Z-summary.json",
-  "latestSnapshot": "2026-12-03T15-23-16.907Z-summary.json",
-  "previousPrefixCount": 203,
-  "latestPrefixCount": 203,
-  "addedCount": 0,
-  "withdrawnCount": 0,
-  "unchangedCount": 203,
+  "summary": {
+    "previousPrefixCount": 203,
+    "latestPrefixCount": 203,
+    "addedCount": 0,
+    "withdrawnCount": 0,
+    "unchangedCount": 203,
+    "netChange": 0,
+    "changePercentage": 0
+  },
+  "addressFamilies": {
+    "added": {
+      "ipv4": 0,
+      "ipv6": 0
+    },
+    "withdrawn": {
+      "ipv4": 0,
+      "ipv6": 0
+    },
+    "unchanged": {
+      "ipv4": 155,
+      "ipv6": 48
+    }
+  },
   "added": [],
   "withdrawn": [],
   "unchanged": [
